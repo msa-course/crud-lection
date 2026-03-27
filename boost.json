@@ -1,0 +1,10 @@
+{
+    "agents": [
+        "codex",
+        "claude_code"
+    ],
+    "guidelines": false,
+    "mcp": true,
+    "nightwatch_mcp": false,
+    "sail": true
+}
